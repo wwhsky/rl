@@ -74,6 +74,3 @@ tests/
 
 # PACE specific
 **/data/*
-
-# Workspace-local files
-note.md
